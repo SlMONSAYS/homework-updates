@@ -394,7 +394,7 @@
   const LOCK_FILE = "login-lock.json";   // the GitHub key, locked with Simon's password
   // Handed-in items stay in the file as comment lines with the time they were checked off:
   //   # done 2026-10-22 15:45 | 2026-10-25 | Math 11 | Worksheet
-  const DONE_RE = /^#\s*done(?:\s+(\d{4}-\d{2}-\d{2})\s+(\d{1,2}):(\d{2}))?\s*\|\s*/;
+  const DONE_RE = /^#\s*done(?:\s+(\d{4}-\d{2}-\d{2})(?:\s+(\d{1,2}):(\d{2}))?)?\s*\|\s*/;
   // Assignments planned for today are kept as "# today <date> | <assignment line>". Only today's
   // date counts, so the list empties itself at midnight; older ones are tidied away on the next save.
   const TODAY_RE = /^#\s*today\s+(\d{4}-\d{2}-\d{2})\s*\|\s*(.*)$/;
@@ -458,7 +458,8 @@
         if (!it) return;
         const day = m[1] && parseDate(m[1]);
         done.push({ ...it, line, rest, prefix: m[0],
-          submitted: day ? new Date(day.getFullYear(), day.getMonth(), day.getDate(), +m[2], +m[3]) : null });
+          submitted: day ? new Date(day.getFullYear(), day.getMonth(), day.getDate(), +(m[2] || 0), +(m[3] || 0)) : null,
+          noTime: !!day && !m[2] });
         return;
       }
       if (!line || line.startsWith("#")) return;
@@ -628,7 +629,7 @@
     if (opts.showClass) title.append(el("span", "cls-inline", " \u00b7 " + it.cls));
     main.append(title);
     if (it.note) main.append(el("span", "note-line", it.note));
-    if (isDone && !opts.inToday) main.append(el("span", "stamp", !it.submitted ? "Submitted" : opts.timeOnly
+    if (isDone && !opts.inToday) main.append(el("span", "stamp", !it.submitted || (it.noTime && opts.timeOnly) ? "Submitted" : opts.timeOnly
       ? "Submitted at " + it.submitted.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit", hour12: true })
       : fmtSubmitted(it.submitted)));
     if (!editing()) {

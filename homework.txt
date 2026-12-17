@@ -6,6 +6,118 @@
 #          Careers 12, PE 12, Psychology 12, Miscellaneous
 # Delete a line when the work is handed in. Lines starting with # are ignored.
 # Items checked off on the website become '# done <date> <time> | ...' lines (the Submitted list).
+2026-10-06 | Anatomy and Physiology 12 | The Parts of the Cell - Worksheet 5 // Resubmit (teacher only saw a blank page)
+2026-10-13 | Anatomy and Physiology 12 | ★ Cell Poster - Eukaryotic Cell
+2026-10-27 | Anatomy and Physiology 12 | Pemba's Ordeal
+2026-11-17 | Anatomy and Physiology 12 | Guided Lab: Pineapple Lab
+2026-11-24 | Anatomy and Physiology 12 | Worksheet 7 - DNA, DNA Replication, and Protein Synthesis
+2026-12-08 | Anatomy and Physiology 12 | ★ Inquiry Lab 1 Draft // Check with teacher
+2026-12-08 | Anatomy and Physiology 12 | At the end of the Biochemistry Section Reflection Questions // Online reflection (do in Jan)
+2026-12-09 | Anatomy and Physiology 12 | Cellular Respiration Quiz 1 // Quiz: study now, write in Jan
+2027-01-05 | Anatomy and Physiology 12 | Mind-Body Connection
+2027-01-05 | Anatomy and Physiology 12 | Worksheet 9 – Human Body Organization
+2027-01-05 | Anatomy and Physiology 12 | Beginning of the Human Body Systems Reflection Questions // Online reflection (do in Jan)
+2027-01-12 | Anatomy and Physiology 12 | Worksheet 10 - The Digestive System
+2027-01-12 | Anatomy and Physiology 12 | Pedro the Geologist
+2027-01-12 | Anatomy and Physiology 12 | Human Organization Quiz // Quiz: study now, write in Jan
+2027-01-19 | Anatomy and Physiology 12 | Guided Lab: Activity 9-A: Lactase Enzyme Activity
+2027-01-26 | Anatomy and Physiology 12 | Worksheet 12 - Respiratory System
+2027-01-26 | Anatomy and Physiology 12 | Digestive System Quiz 1 // Quiz: study now, write in Jan
+2026-11-19 | Careers 12 | Educated Citizen
+2026-11-27 | Careers 12 | Digital Footprints
+2026-12-05 | Careers 12 | Digital Footprint Discussion Reflection
+2026-12-13 | Careers 12 | Personal Career Development Plan
+2026-12-21 | Careers 12 | Potential Career Interest
+2026-12-29 | Careers 12 | Capstone Connection
+2027-01-06 | Careers 12 | ★ Examine Essential Skills
+2027-01-14 | Careers 12 | Case Studies: Communication & Interpersonal Skills in the Workplace
+2027-01-22 | Careers 12 | Practice Communication Skills/Resume & Cover Letter
+2027-01-30 | Careers 12 | Networking: The Information Interview
+2026-09-23 | Chemistry 11 | Periodic Trends Activity // TOP PRIORITY (IE plan)
+2026-10-28 | Chemistry 11 | Post Atoms and Molecules Reflection Questions // Online reflection (do in Jan)
+2026-11-04 | Chemistry 11 | VSEPR Easy
+2026-11-04 | Chemistry 11 | Pre Solubility Unit Reflection Questions // Online reflection (do in Jan)
+2026-11-18 | Chemistry 11 | VSPER - Molecule shape assignment
+2026-11-18 | Chemistry 11 | VSPER pHet Simulation
+2026-11-25 | Chemistry 11 | VSPER Quiz // Quiz: study now, write in Jan
+2026-12-02 | Chemistry 11 | Polarity and Properties Lab
+2026-12-09 | Chemistry 11 | Significant Figures Practice Quiz/Game // Quiz: study now, write in Jan
+2026-12-09 | Chemistry 11 | Solubility Workbook
+2026-12-09 | Chemistry 11 | Post Solubility Reflection Questions // Online reflection (do in Jan)
+2026-12-16 | Chemistry 11 | Aluminum Foil Lab
+2026-12-16 | Chemistry 11 | Sig Fig Quiz // Quiz: study now, write in Jan
+2026-12-16 | Chemistry 11 | Pre Moles Unit Reflection Questions // Online reflection (do in Jan)
+2027-01-06 | Chemistry 11 | Density Stations
+2027-01-06 | Chemistry 11 | Unit Conversions and Sig Figs Quiz 1 // Quiz: study now, write in Jan
+2027-01-13 | Chemistry 11 | Moles Popcorn Lab // In-class lab (Jan)
+2027-01-13 | Chemistry 11 | Unit Conversions and Sig Figs Quiz 2 // Quiz: study now, write in Jan
+2027-01-20 | Chemistry 11 | Calculating Mass Lab // In-class lab (Jan)
+2027-01-20 | Chemistry 11 | Accuracy and Precision Quiz // Quiz: study now, write in Jan
+2027-01-27 | Chemistry 11 | Candy Cane Lab // In-class lab (Jan)
+2027-01-27 | Chemistry 11 | Moles Practice Quiz 1 // Quiz: study now, write in Jan
+2027-02-17 | Chemistry 11 | ★ Moles Workbook
+2026-12-18 | Humanities 12 | ★ WW2 Master Project - Fall of France
+2027-01-05 | Humanities 12 | Taming of the Shrew - Acts 1-2 RSQ Notes
+2027-01-05 | Humanities 12 | WW2 Video WSQ Notes
+2027-01-12 | Humanities 12 | ★ WW2 Master Project - group presentation
+2027-01-19 | Humanities 12 | ★ WW2 Exam // Quiz: study now, write in Jan
+2026-10-31 | Math 11 | ★ Chapter 2 Test Written Response // Quiz: study now, write in Jan
+2026-11-01 | Math 11 | Section 5.1 Assignment
+2026-11-04 | Math 11 | Section 5.3 - Standard Deviation Assignment
+2026-11-10 | Math 11 | Mid Chapter 5 Quiz // Quiz: study now, write in Jan
+2026-11-12 | Math 11 | Section 5.4 - The Normal Distribution Assignment
+2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
+2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
+2026-11-23 | Math 11 | ★ Chapter 5 Test Multiple Choice // Quiz: study now, write in Jan
+2026-11-29 | Math 11 | ★ Chapter 5 Test Written Response // Quiz: study now, write in Jan
+2026-12-07 | Math 11 | ★ Statistics Project - Hand in
+2026-12-15 | Math 11 | ★ Foundations Math 11 First Proctored Exam // Proctored: book in Jan
+2027-01-04 | Math 11 | Section 6.1 Assignment
+2027-01-04 | Math 11 | Section 6.3 Assignment
+2027-01-05 | Math 11 | Section 6.4 Assignment
+2027-01-05 | Math 11 | ★ Chapter 6 Test Multiple Choice // Quiz: study now, write in Jan
+2027-01-06 | Math 11 | Section 6.6 Assignment
+2027-01-11 | Math 11 | ★ Chapter 6 Test Written Response // Quiz: study now, write in Jan
+2027-01-14 | Math 11 | Section 7.1 Assignment
+2027-01-18 | Math 11 | Section 7.2 Assignment
+2027-01-22 | Math 11 | Section 7.3 Assignment
+2027-01-25 | Math 11 | Section 7.4 Assignment
+2027-01-31 | Math 11 | ★ Chapter 7.1 - 7.4 Test Multiple Choice // Quiz: study now, write in Jan
+2026-11-19 | Miscellaneous | Start A Work Experience/Volunteer Log (30 Hours Mandatory For Graduation)
+2026-10-23 | PE 12 | 6 Signs of an Emotionally Abusive Relationship
+2026-11-07 | PE 12 | ★ UNIT 1 Health Project - Where does your help come from?
+2026-11-22 | PE 12 | LEADERSHIP - Coaching, Officiating or Mentoring
+2026-12-27 | PE 12 | How meal planning can support a healthy diet
+2027-01-11 | PE 12 | ★ UNIT 2 Health Project - Meal Planning
+2027-01-26 | PE 12 | ★ LEADERSHIP - Project Proposal
+2026-10-21 | Psychology 12 | ★ Assignment 2.2 - Research Paper on a Psychologist
+2026-10-28 | Psychology 12 | ★ 2 Proctored Test #1 - Psychologists and Research Methods // Proctored: book in Jan
+2026-11-01 | Psychology 12 | Possible Research Topic with Thesis and Plan
+2026-11-04 | Psychology 12 | Module 3 Notes // Read notes (Study by unit)
+2026-11-10 | Psychology 12 | Assignment 3.1 - Neurons, the Nervous System, and Endocrine System
+2026-11-16 | Psychology 12 | Assignment 3.2 - Brain Parts and Questions
+2026-11-22 | Psychology 12 | Assignment 3.3 - Drugs Affect the Nervous System
+2026-11-25 | Psychology 12 | 3 Neuroscience Forum // Draft now, post in Jan
+2026-11-29 | Psychology 12 | 3 Brain and Nervous System // Quiz: study now, write in Jan
+2026-12-04 | Psychology 12 | Sensation - Module 4 Notes for Chapter 5 // Read notes (Study by unit)
+2026-12-06 | Psychology 12 | Assignment 4.1A - Seeing and Hearing
+2026-12-09 | Psychology 12 | Assignment 4.1B - Senses
+2026-12-11 | Psychology 12 | 4 What Is Your Most Important Sense? // Draft now, post in Jan
+2026-12-14 | Psychology 12 | Perception - Module 4 Notes for Chapter 6 // Read notes (Study by unit)
+2026-12-17 | Psychology 12 | Assignment 4.2 - Human Factors Psychology
+2026-12-20 | Psychology 12 | Assignment 4.3 - Designing With Gestalt Principles
+2026-12-23 | Psychology 12 | 4 Is There Extrasensory Perception? // Draft now, post in Jan
+2026-12-26 | Psychology 12 | Consciousness - Module 4 Notes on Chapter 7 // Read notes (Study by unit)
+2026-12-30 | Psychology 12 | Assignment 4.4 - Sleep
+2027-01-02 | Psychology 12 | 4 Why Sleep? // Draft now, post in Jan
+2027-01-07 | Psychology 12 | 4 Sensation and Perception // Quiz: study now, write in Jan
+2027-01-10 | Psychology 12 | Module 5 Notes // Read notes (Study by unit)
+2027-01-14 | Psychology 12 | Assignment 5.1 - Identifying Learning Theories
+2027-01-20 | Psychology 12 | ★ Learning Theories Presentation
+2027-01-23 | Psychology 12 | 5 Learning Experiences // Draft now, post in Jan
+2027-01-26 | Psychology 12 | 5 Learning Theories // Quiz: study now, write in Jan
+2027-01-27 | Psychology 12 | Module 5 Notes - Memory and Intelligence // Read notes (Study by unit)
+2027-01-30 | Psychology 12 | 5 Memory and Intelligence // Quiz: study now, write in Jan
 # done 2026-11-07 22:23 | 2026-10-25 | Humanities 12 | Take WSQ Notes On 12 Videos
 # done 2026-11-08 01:08 | 2026-10-08 | Humanities 12 | Canvatoon Mini-Assignment
 # done 2026-11-04 21:11 | 2026-10-15 | Math 11 | Mid Chapter 2 Quiz
@@ -25,3 +137,6 @@
 # done 2026-11-10 07:21 | 2026-11-01 | Humanities 12 | Write an Epilogue For "Great Gatsby" // Peer editing next class
 # done 2026-11-09 13:55 | 2026-11-01 | Humanities 12 | Finalize Stalin Script/Research and Record Voiceover
 # done 2026-11-21 15:54 | 2026-11-21 | PE 12 | Walk-and-Talk // Unit 1
+# done 2026-12-07 | 2026-10-24 | Psychology 12 | 2 The Ethics of Psychological Research
+# done 2026-11-26 | 2026-10-25 | Math 11 | Chapter 2 Test Multiple Choice
+# done 2026-11-19 | 2026-10-15 | Math 11 | Section 2.3 Assignment
