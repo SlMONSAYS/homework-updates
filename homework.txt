@@ -65,7 +65,7 @@
 2027-01-19 | Humanities 12 | ★ WW2 Exam // Quiz: study now, write in Jan
 2026-10-31 | Math 11 | ★ Chapter 2 Test Written Response // Quiz: study now, write in Jan
 # done 2026-12-21 20:00 | 2026-11-01 | Math 11 | Section 5.1 Assignment
-2026-11-04 | Math 11 | Section 5.3 - Standard Deviation Assignment
+# done 2026-12-21 22:21 | 2026-11-04 | Math 11 | Section 5.3 - Standard Deviation Assignment
 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections // Check with teacher
 2026-11-10 | Math 11 | Mid Chapter 5 Quiz // Quiz: study now, write in Jan
 2026-11-12 | Math 11 | Section 5.4 - The Normal Distribution Assignment
