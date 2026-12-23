@@ -63,24 +63,21 @@
 2027-01-05 | Humanities 12 | WW2 Video WSQ Notes
 2027-01-12 | Humanities 12 | ★ WW2 Master Project - group presentation
 2027-01-19 | Humanities 12 | ★ WW2 Exam // Quiz: study now, write in Jan
-2026-10-31 | Math 11 | ★ Chapter 2 Test Written Response // Quiz: study now, write in Jan
-# done 2026-12-21 20:00 | 2026-11-01 | Math 11 | Section 5.1 Assignment
-# done 2026-12-21 22:21 | 2026-11-04 | Math 11 | Section 5.3 - Standard Deviation Assignment
 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections // Check with teacher
-2026-11-10 | Math 11 | Mid Chapter 5 Quiz // Quiz: study now, write in Jan
-# done 2026-12-22 15:36 | 2026-11-12 | Math 11 | Section 5.4 - The Normal Distribution Assignment
-2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
-2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
-2026-11-23 | Math 11 | ★ Chapter 5 Test Multiple Choice // Quiz: study now, write in Jan
-2026-11-29 | Math 11 | ★ Chapter 5 Test Written Response // Quiz: study now, write in Jan
 2026-12-07 | Math 11 | ★ Statistics Project - Hand in
-2026-12-15 | Math 11 | ★ Foundations Math 11 First Proctored Exam // Proctored: book in Jan
+2026-12-29 | Math 11 | Math study block 1 // Study over break
+2027-01-02 | Math 11 | Math study block 2 // Study over break
 2027-01-04 | Math 11 | Section 6.1 Assignment
 2027-01-04 | Math 11 | Section 6.3 Assignment
+2027-01-05 | Math 11 | ★ Chapter 2 Test Written Response // Write after break (needs Brightspace)
 2027-01-05 | Math 11 | Section 6.4 Assignment
 2027-01-05 | Math 11 | ★ Chapter 6 Test Multiple Choice // Quiz: study now, write in Jan
+2027-01-06 | Math 11 | Mid Chapter 5 Quiz // Write after break (needs Brightspace)
 2027-01-06 | Math 11 | Section 6.6 Assignment
+2027-01-07 | Math 11 | ★ Chapter 5 Test Multiple Choice // Write after break (needs Brightspace)
+2027-01-08 | Math 11 | ★ Chapter 5 Test Written Response // Write after break (needs Brightspace)
 2027-01-11 | Math 11 | ★ Chapter 6 Test Written Response // Quiz: study now, write in Jan
+2027-01-13 | Math 11 | ★ Foundations Math 11 First Proctored Exam // Proctored: book in Jan
 2027-01-14 | Math 11 | Section 7.1 Assignment
 2027-01-18 | Math 11 | Section 7.2 Assignment
 2027-01-22 | Math 11 | Section 7.3 Assignment
@@ -121,6 +118,9 @@
 2027-01-26 | Psychology 12 | 5 Learning Theories // Quiz: study now, write in Jan
 2027-01-27 | Psychology 12 | Module 5 Notes - Memory and Intelligence // Read notes (Study by unit)
 2027-01-30 | Psychology 12 | 5 Memory and Intelligence // Quiz: study now, write in Jan
+# done 2026-12-21 20:00 | 2026-11-01 | Math 11 | Section 5.1 Assignment
+# done 2026-12-21 22:21 | 2026-11-04 | Math 11 | Section 5.3 - Standard Deviation Assignment
+# done 2026-12-22 15:36 | 2026-11-12 | Math 11 | Section 5.4 - The Normal Distribution Assignment
 # done 2026-11-07 22:23 | 2026-10-25 | Humanities 12 | Take WSQ Notes On 12 Videos
 # done 2026-11-08 01:08 | 2026-10-08 | Humanities 12 | Canvatoon Mini-Assignment
 # done 2026-11-04 21:11 | 2026-10-15 | Math 11 | Mid Chapter 2 Quiz
@@ -143,3 +143,5 @@
 # done 2026-12-07 | 2026-10-24 | Psychology 12 | 2 The Ethics of Psychological Research
 # done 2026-11-26 | 2026-10-25 | Math 11 | Chapter 2 Test Multiple Choice
 # done 2026-11-19 | 2026-10-15 | Math 11 | Section 2.3 Assignment
+# done 2026-12-23 | 2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
+# done 2026-12-23 | 2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
