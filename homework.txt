@@ -23,7 +23,6 @@
 2027-01-19 | Anatomy and Physiology 12 | Guided Lab: Activity 9-A: Lactase Enzyme Activity
 2027-01-26 | Anatomy and Physiology 12 | Worksheet 12 - Respiratory System
 2027-01-26 | Anatomy and Physiology 12 | Digestive System Quiz 1 // Quiz: study now, write in Jan
-2026-11-19 | Careers 12 | Educated Citizen
 2026-11-27 | Careers 12 | Digital Footprints
 2026-12-05 | Careers 12 | Digital Footprint Discussion Reflection
 2026-12-13 | Careers 12 | Personal Career Development Plan
@@ -145,3 +144,4 @@
 # done 2026-12-23 | 2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
 # done 2026-12-23 | 2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
 # done 2026-12-23 | 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections
+# done 2026-12-23 | 2026-11-19 | Careers 12 | Educated Citizen
