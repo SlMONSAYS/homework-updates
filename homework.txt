@@ -140,8 +140,8 @@
 # done 2026-11-21 15:54 | 2026-11-21 | PE 12 | Walk-and-Talk // Unit 1
 # done 2026-12-07 | 2026-10-24 | Psychology 12 | 2 The Ethics of Psychological Research
 # done 2026-11-26 | 2026-10-25 | Math 11 | Chapter 2 Test Multiple Choice
-# done 2026-11-19 | 2026-10-15 | Math 11 | Section 2.3 Assignment
-# done 2026-12-23 | 2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
-# done 2026-12-23 | 2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
-# done 2026-12-23 | 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections
-# done 2026-12-23 | 2026-11-19 | Careers 12 | Educated Citizen
+# done 2026-11-19 18:38 | 2026-10-15 | Math 11 | Section 2.3 Assignment
+# done 2026-12-23 09:07 | 2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
+# done 2026-12-23 09:07 | 2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
+# done 2026-11-19 17:21 | 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections
+# done 2026-12-23 13:42 | 2026-11-19 | Careers 12 | Educated Citizen
