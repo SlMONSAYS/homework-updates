@@ -63,7 +63,6 @@
 2027-01-05 | Humanities 12 | WW2 Video WSQ Notes
 2027-01-12 | Humanities 12 | ★ WW2 Master Project - group presentation
 2027-01-19 | Humanities 12 | ★ WW2 Exam // Quiz: study now, write in Jan
-2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections // Check with teacher
 2026-12-07 | Math 11 | ★ Statistics Project - Hand in
 2026-12-29 | Math 11 | Math study block 1 // Study over break
 2027-01-02 | Math 11 | Math study block 2 // Study over break
@@ -145,3 +144,4 @@
 # done 2026-11-19 | 2026-10-15 | Math 11 | Section 2.3 Assignment
 # done 2026-12-23 | 2026-11-15 | Math 11 | Section 5.5 - Z-Scores Assignment
 # done 2026-12-23 | 2026-11-17 | Math 11 | Section 5.6 - Confidence Intervals Assignment
+# done 2026-12-23 | 2026-11-05 | Math 11 | Mid Chapter 2 Quiz - corrections
