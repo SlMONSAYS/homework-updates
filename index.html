@@ -459,7 +459,7 @@
         const day = m[1] && parseDate(m[1]);
         done.push({ ...it, line, rest, prefix: m[0],
           submitted: day ? new Date(day.getFullYear(), day.getMonth(), day.getDate(), +(m[2] || 0), +(m[3] || 0)) : null,
-          noTime: !!day && !m[2] });
+          noTime: !!day && !m[2], pos: i });
         return;
       }
       if (!line || line.startsWith("#")) return;
@@ -786,7 +786,9 @@
   }
 
   // Long cards start collapsed to a few per class, so every class shows; "Show all" opens the rest.
+  // A single leftover item is just shown: "Show 1 more" would take as much room as the item.
   const PER_CLASS = 3;
+  const isLong = list => list.length > PER_CLASS + 1;
   const expanded = new Set();
 
   // Items are grouped by class by default; opts.groupBy can group them some other way (e.g. by day),
@@ -811,12 +813,12 @@
       const ul = el("ul");
       const clsKey = container.id + "|" + cls;
       const clsOpen = open || expanded.has(clsKey);
-      const shown = clsOpen ? mine : mine.slice(0, PER_CLASS);
+      const shown = clsOpen || !isLong(mine) ? mine : mine.slice(0, PER_CLASS);
       for (const it of shown) ul.append(itemRow(it, label, opts.row));
       container.append(ul);
-      if (mine.length > PER_CLASS) overflow = true;
+      if (isLong(mine)) overflow = true;
       // Tap "Show N more" to open just this class; "Show less" closes it again.
-      if (mine.length > PER_CLASS && !open) {
+      if (isLong(mine) && !open) {
         const more = el("button", "more-hint", clsOpen ? "Show less" : "Show " + (mine.length - PER_CLASS) + " more");
         more.type = "button";
         more.onclick = () => toggle(clsKey);
@@ -917,7 +919,7 @@
       if (!it.submitted) return "Was due " + fmt(it.due);
       const late = Math.round((startOfDay(it.submitted) - it.due) / DAY);
       return late <= 0 ? "On time" : lateLabel(late);
-    }, "Nothing submitted yet.", (a, b) => (b.submitted || 0) - (a.submitted || 0),
+    }, "Nothing submitted yet.", (a, b) => (b.submitted || 0) - (a.submitted || 0) || b.pos - a.pos,   // no time: last added first
     { groupBy: dayName, row: { showClass: true, timeOnly: true } });
     $("clear-done").hidden = !ed || !done.length;
 
