@@ -24,7 +24,7 @@
 2027-01-26 | Anatomy and Physiology 12 | Worksheet 12 - Respiratory System
 2027-01-26 | Anatomy and Physiology 12 | Digestive System Quiz 1 // Quiz: study now, write in Jan
 # done 2026-12-27 19:29 | 2026-11-27 | Careers 12 | Digital Footprints
-2026-12-05 | Careers 12 | Digital Footprint Discussion Reflection
+# done 2026-12-27 19:49 | 2026-12-05 | Careers 12 | Digital Footprint Discussion Reflection
 2026-12-13 | Careers 12 | Personal Career Development Plan
 2026-12-21 | Careers 12 | Potential Career Interest
 2026-12-29 | Careers 12 | Capstone Connection
