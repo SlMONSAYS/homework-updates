@@ -93,7 +93,7 @@
 2026-11-01 | Psychology 12 | Possible Research Topic with Thesis and Plan
 2026-11-04 | Psychology 12 | Module 3 Notes // Read notes (Study by unit)
 # done 2026-12-27 21:07 | 2026-11-10 | Psychology 12 | Assignment 3.1 - Neurons, the Nervous System, and Endocrine System
-2026-11-16 | Psychology 12 | Assignment 3.2 - Brain Parts and Questions
+# done 2026-12-30 17:11 | 2026-11-16 | Psychology 12 | Assignment 3.2 - Brain Parts and Questions
 2026-11-22 | Psychology 12 | Assignment 3.3 - Drugs Affect the Nervous System
 2026-11-25 | Psychology 12 | 3 Neuroscience Forum // Draft now, post in Jan
 2026-11-29 | Psychology 12 | 3 Brain and Nervous System // Quiz: study now, write in Jan
