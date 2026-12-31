@@ -90,7 +90,7 @@
 2027-01-26 | PE 12 | ★ LEADERSHIP - Project Proposal
 # done 2026-12-28 20:01 | 2026-10-21 | Psychology 12 | ★ Assignment 2.2 - Research Paper on a Psychologist
 2026-10-28 | Psychology 12 | ★ 2 Proctored Test #1 - Psychologists and Research Methods // Proctored: book in Jan
-2026-11-01 | Psychology 12 | Possible Research Topic with Thesis and Plan
+# done 2026-12-30 21:47 | 2026-11-01 | Psychology 12 | Possible Research Topic with Thesis and Plan
 2026-11-04 | Psychology 12 | Module 3 Notes // Read notes (Study by unit)
 # done 2026-12-27 21:07 | 2026-11-10 | Psychology 12 | Assignment 3.1 - Neurons, the Nervous System, and Endocrine System
 # done 2026-12-30 17:11 | 2026-11-16 | Psychology 12 | Assignment 3.2 - Brain Parts and Questions
